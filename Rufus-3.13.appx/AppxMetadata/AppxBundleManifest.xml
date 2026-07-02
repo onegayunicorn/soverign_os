@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Bundle SchemaVersion="4.0" IgnorableNamespaces="b4" xmlns="http://schemas.microsoft.com/appx/2013/bundle" xmlns:b4="http://schemas.microsoft.com/appx/2018/bundle">
+	<Identity Name="Rufus" Publisher="CN=Akeo Consulting, O=Akeo Consulting, STREET=24 Grey Rock, L=Milford, S=Co. Donegal, PostalCode=F92 D667, C=IE" Version="2020.1120.1332.0"/>
+	<Packages>
+		<Package Type="application" Version="3.13.1730.0" Architecture="arm" FileName="Rufus-arm.appx" Offset="44" Size="1515484">
+			<Resources>
+				<Resource Language="en-US"/>
+			</Resources>
+			<b4:Dependencies>
+				<b4:TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14316.0" MaxVersionTested="10.0.19042.572"/>
+			</b4:Dependencies>
+		</Package>
+		<Package Type="application" Version="3.13.1730.0" Architecture="arm64" FileName="Rufus-arm64.appx" Offset="1515598" Size="1562058">
+			<Resources>
+				<Resource Language="en-US"/>
+			</Resources>
+			<b4:Dependencies>
+				<b4:TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14316.0" MaxVersionTested="10.0.19042.572"/>
+			</b4:Dependencies>
+		</Package>
+		<Package Type="application" Version="3.13.1730.0" Architecture="x64" FileName="Rufus-x64.appx" Offset="3077724" Size="1574197">
+			<Resources>
+				<Resource Language="en-US"/>
+			</Resources>
+			<b4:Dependencies>
+				<b4:TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14316.0" MaxVersionTested="10.0.19042.572"/>
+			</b4:Dependencies>
+		</Package>
+		<Package Type="application" Version="3.13.1730.0" Architecture="x86" FileName="Rufus-x86.appx" Offset="4651989" Size="1535914">
+			<Resources>
+				<Resource Language="en-US"/>
+			</Resources>
+			<b4:Dependencies>
+				<b4:TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14316.0" MaxVersionTested="10.0.19042.572"/>
+			</b4:Dependencies>
+		</Package>
+	</Packages>
+</Bundle>

@@ -1,0 +1,1385 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="folderBrowserDialog.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>43, 18</value>
+  </metadata>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="txtAppFolderPath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="txtAppFolderPath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 43</value>
+  </data>
+  <data name="txtAppFolderPath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>355, 20</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="txtAppFolderPath.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtAppFolderPath.Name" xml:space="preserve">
+    <value>txtAppFolderPath</value>
+  </data>
+  <data name="&gt;&gt;txtAppFolderPath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtAppFolderPath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtAppFolderPath.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="btnBrowseAppFolder.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnBrowseAppFolder.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnBrowseAppFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>377, 42</value>
+  </data>
+  <data name="btnBrowseAppFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 22</value>
+  </data>
+  <data name="btnBrowseAppFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="btnBrowseAppFolder.Text" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="&gt;&gt;btnBrowseAppFolder.Name" xml:space="preserve">
+    <value>btnBrowseAppFolder</value>
+  </data>
+  <data name="&gt;&gt;btnBrowseAppFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnBrowseAppFolder.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnBrowseAppFolder.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="labAppFolderPath.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labAppFolderPath.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labAppFolderPath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 27</value>
+  </data>
+  <data name="labAppFolderPath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 13</value>
+  </data>
+  <data name="labAppFolderPath.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="labAppFolderPath.Text" xml:space="preserve">
+    <value>Select directory with application to pack</value>
+  </data>
+  <data name="&gt;&gt;labAppFolderPath.Name" xml:space="preserve">
+    <value>labAppFolderPath</value>
+  </data>
+  <data name="&gt;&gt;labAppFolderPath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labAppFolderPath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labAppFolderPath.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="labPackPath.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labPackPath.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labPackPath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 76</value>
+  </data>
+  <data name="labPackPath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>193, 13</value>
+  </data>
+  <data name="labPackPath.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="labPackPath.Text" xml:space="preserve">
+    <value>Select where packed app will be saved</value>
+  </data>
+  <data name="&gt;&gt;labPackPath.Name" xml:space="preserve">
+    <value>labPackPath</value>
+  </data>
+  <data name="&gt;&gt;labPackPath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labPackPath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labPackPath.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="txtPackExePath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="txtPackExePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 92</value>
+  </data>
+  <data name="txtPackExePath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>355, 20</value>
+  </data>
+  <data name="txtPackExePath.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;txtPackExePath.Name" xml:space="preserve">
+    <value>txtPackExePath</value>
+  </data>
+  <data name="&gt;&gt;txtPackExePath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtPackExePath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;txtPackExePath.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="btnBrowsePackPath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnBrowsePackPath.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnBrowsePackPath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>377, 91</value>
+  </data>
+  <data name="btnBrowsePackPath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 22</value>
+  </data>
+  <data name="btnBrowsePackPath.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="btnBrowsePackPath.Text" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="&gt;&gt;btnBrowsePackPath.Name" xml:space="preserve">
+    <value>btnBrowsePackPath</value>
+  </data>
+  <data name="&gt;&gt;btnBrowsePackPath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnBrowsePackPath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnBrowsePackPath.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <metadata name="saveFileDialog.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>206, 18</value>
+  </metadata>
+  <data name="saveFileDialog.Filter" xml:space="preserve">
+    <value>Executables|*.exe</value>
+  </data>
+  <data name="treeView.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="treeView.ImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <metadata name="treeViewIconsList.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>342, 18</value>
+  </metadata>
+  <data name="treeViewIconsList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAAAq
+        DgAAAk1TRnQBSQFMAgEBCgEAASQBAQEkAQEBEAEAARABAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABQAMAATADAAEBAQABCAYAAQwYAAGAAgABgAMAAoABAAGAAwABgAEAAYABAAKAAgADwAEAAcAB3AHA
+        AQAB8AHKAaYBAAEzBQABMwEAATMBAAEzAQACMwIAAxYBAAMcAQADIgEAAykBAANVAQADTQEAA0IBAAM5
+        AQABgAF8Af8BAAJQAf8BAAGTAQAB1gEAAf8B7AHMAQABxgHWAe8BAAHWAucBAAGQAakBrQIAAf8BMwMA
+        AWYDAAGZAwABzAIAATMDAAIzAgABMwFmAgABMwGZAgABMwHMAgABMwH/AgABZgMAAWYBMwIAAmYCAAFm
+        AZkCAAFmAcwCAAFmAf8CAAGZAwABmQEzAgABmQFmAgACmQIAAZkBzAIAAZkB/wIAAcwDAAHMATMCAAHM
+        AWYCAAHMAZkCAALMAgABzAH/AgAB/wFmAgAB/wGZAgAB/wHMAQABMwH/AgAB/wEAATMBAAEzAQABZgEA
+        ATMBAAGZAQABMwEAAcwBAAEzAQAB/wEAAf8BMwIAAzMBAAIzAWYBAAIzAZkBAAIzAcwBAAIzAf8BAAEz
+        AWYCAAEzAWYBMwEAATMCZgEAATMBZgGZAQABMwFmAcwBAAEzAWYB/wEAATMBmQIAATMBmQEzAQABMwGZ
+        AWYBAAEzApkBAAEzAZkBzAEAATMBmQH/AQABMwHMAgABMwHMATMBAAEzAcwBZgEAATMBzAGZAQABMwLM
+        AQABMwHMAf8BAAEzAf8BMwEAATMB/wFmAQABMwH/AZkBAAEzAf8BzAEAATMC/wEAAWYDAAFmAQABMwEA
+        AWYBAAFmAQABZgEAAZkBAAFmAQABzAEAAWYBAAH/AQABZgEzAgABZgIzAQABZgEzAWYBAAFmATMBmQEA
+        AWYBMwHMAQABZgEzAf8BAAJmAgACZgEzAQADZgEAAmYBmQEAAmYBzAEAAWYBmQIAAWYBmQEzAQABZgGZ
+        AWYBAAFmApkBAAFmAZkBzAEAAWYBmQH/AQABZgHMAgABZgHMATMBAAFmAcwBmQEAAWYCzAEAAWYBzAH/
+        AQABZgH/AgABZgH/ATMBAAFmAf8BmQEAAWYB/wHMAQABzAEAAf8BAAH/AQABzAEAApkCAAGZATMBmQEA
+        AZkBAAGZAQABmQEAAcwBAAGZAwABmQIzAQABmQEAAWYBAAGZATMBzAEAAZkBAAH/AQABmQFmAgABmQFm
+        ATMBAAGZATMBZgEAAZkBZgGZAQABmQFmAcwBAAGZATMB/wEAApkBMwEAApkBZgEAA5kBAAKZAcwBAAKZ
+        Af8BAAGZAcwCAAGZAcwBMwEAAWYBzAFmAQABmQHMAZkBAAGZAswBAAGZAcwB/wEAAZkB/wIAAZkB/wEz
+        AQABmQHMAWYBAAGZAf8BmQEAAZkB/wHMAQABmQL/AQABzAMAAZkBAAEzAQABzAEAAWYBAAHMAQABmQEA
+        AcwBAAHMAQABmQEzAgABzAIzAQABzAEzAWYBAAHMATMBmQEAAcwBMwHMAQABzAEzAf8BAAHMAWYCAAHM
+        AWYBMwEAAZkCZgEAAcwBZgGZAQABzAFmAcwBAAGZAWYB/wEAAcwBmQIAAcwBmQEzAQABzAGZAWYBAAHM
+        ApkBAAHMAZkBzAEAAcwBmQH/AQACzAIAAswBMwEAAswBZgEAAswBmQEAA8wBAALMAf8BAAHMAf8CAAHM
+        Af8BMwEAAZkB/wFmAQABzAH/AZkBAAHMAf8BzAEAAcwC/wEAAcwBAAEzAQAB/wEAAWYBAAH/AQABmQEA
+        AcwBMwIAAf8CMwEAAf8BMwFmAQAB/wEzAZkBAAH/ATMBzAEAAf8BMwH/AQAB/wFmAgAB/wFmATMBAAHM
+        AmYBAAH/AWYBmQEAAf8BZgHMAQABzAFmAf8BAAH/AZkCAAH/AZkBMwEAAf8BmQFmAQAB/wKZAQAB/wGZ
+        AcwBAAH/AZkB/wEAAf8BzAIAAf8BzAEzAQAB/wHMAWYBAAH/AcwBmQEAAf8CzAEAAf8BzAH/AQAC/wEz
+        AQABzAH/AWYBAAL/AZkBAAL/AcwBAAJmAf8BAAFmAf8BZgEAAWYC/wEAAf8CZgEAAf8BZgH/AQAC/wFm
+        AQABIQEAAaUBAANfAQADdwEAA4YBAAOWAQADywEAA7IBAAPXAQAD3QEAA+MBAAPqAQAD8QEAA/gBAAHw
+        AfsB/wEAAaQCoAEAA4ADAAH/AgAB/wMAAv8BAAH/AwAB/wEAAf8BAAL/AgAD/0EAEAkBAA5LIQABCQ4T
+        AQkBAAFLDJoBSyEAAQkOEwEJAQABSwyaAUshAAEJAhMBEgFtAxMECAMTAQkBAAFLDJoBSyEAAQkCEwFt
+        AQgB6wkTAQkBAAFLDJoBSyEAAQkDEwHqAQcB7AgTAQkBAAFLDJoBSyEAAQkDEwHqAQcB7AgTAQkBAAFL
+        DJoBSyEAAQkCEwFtAQgB6wkTAQkBAAFLA5oBdARLAXQDmgFLIQABCQITARIBbQoTAQkBAAFLDJoBSyEA
+        AQkOEwEJAQABSwyaAUshAAEJDhMBCRBLIAABCQ4TAQkBSw6aAUsgABAJAUsOmgFLIAAQCRBLoQAOSwMA
+        DOwEAAzsEwABSwyaAUsDAAHsCv8B7AQAAewK/wHsEwABSwyaAUsDAAHsCv8B7AQAAewK/wHsBQAB9wrs
+        Af8CAAFLDJoBSwMAAewD/wHzAfAF/wHsBAAB7Ar/AewFAAEHAfEI/wHvAfMCAAFLDJoBSwMAAewD/wG1
+        AbsF/wHsBAAB7AP/AewB/wEHAZEBBwL/AewCAAMZAbsBBwj/AQcB8AIAAUsMmgFLAwAB7AP/AbQBzwLy
+        A/8B7AQAAewD/wHsAf8B7AH0AewC/wHsBQAB8wHvAfEGrQG1AfABBwIAAUsMmgFLAwAB7AP/AbsBrQK0
+        A/8B7AQAAewD/wHsAf8B7AH0AewC/wHsAgAEGQHtAf8BzwTcAbUBtAH0AfcCAAFLDJoBSwMAAewE/wG0
+        Aq0D/wHsBAAB7AL/AQcB7AH/AQcBkQEHAv8B7AYAAfcB9AG0AfIBEgP/AbQB/wHtAf8BAAFLDJoBSwMA
+        AewD/wHzAbQCrQP/AewEAAHsCv8B7AIABBkB7wHxAbUGrQHxAe8B8wEAAUsMmgFLAwAB7Ar/AewEAAHs
+        Cv8B7AIABBkBuwEHCP8BBwHwAQABSwOaAXkESwF5A5oBSwMAAewG/wXsBAAB7Ab/BewGAAHzCuwBBwEA
+        AUsMmgFLAwAB7Ab/AewB/wH0AfcB7wQAAewG/wHsAv8B9wHvBgAB/wrsAfcBAAFLDJoBSwMAAewG/wHs
+        Af8B9wHvBQAB7Ab/AewB/wH3Ae8UAA5LAwAB7Ab/AewB9wHvBgAB7Ab/AewB9wHvJgAI7AHvBwAI7AH3
+        Af9UAB9LAf8CAAzsBAAMRgIAAUsOmgJLAXkMmgFRAfQCAAHsCv8B7AQAAUYKlAFGAgABSw6aAksBeQya
+        AXMB8wIAAewK/wHsBAABRgqUAUYCAAFLDpoCSwF0DJoBdAHyAgAB7Ar/AewEAAFGCpQBRgIAAUsOmgJL
+        AXQMmgF0ARoCAAHsCv8B7AQAAUYBlAK9AZQCvQGUAr0BlAFGAgABSw6aAksBdAyaAXQBBwIAAewK/wHs
+        BAABRgGUAb0ClAG9AfMBlAG9ApQBRgIAAUsOmgJLAVEMmgF5ARwCAAHsCv8B7AQAAUYBlAK9AZQCvQGU
+        Af8BvQGUAUYCAAFLDpoHSwFRAXQGmgF5AXMCAAHsCv8B7AQAAUYBlAK9AZQB8wG9AZQBvQKUAUYCAAFL
+        DpoCSwV5AXQBUQdLAXMCAAHsCv8B7AQAAUYClAG9BJQBvQKUAUYCAAFLDpoCSw15AUsDAAHsCv8B7AQA
+        AUYKlAFGAgAFSwFRAXQImgJLDXkBSwMAAewG/wXsBAABRgaUBUYCAAFLBHkBdAFRCksEeQF0AXMISwMA
+        AewG/wHsAf8B9AH3Ae8EAAFGBpQBRgL/AW8BkwIAAUsDeQF0AXMBvAkAAUsDeQF0AXMBvAsAAewG/wHs
+        Af8B9wHvBQABRgaUAUYB/wJvAwAFSwG8CgAFSwG8DAAB7Ab/AewB9wHvBgABRgaUAUYBbwGTJgAI7AHv
+        BwAIRgFvBQABQgFNAT4HAAE+AwABKAMAAUADAAEwAwABAQEAAQEFAAGAAQEWAAP/AQAE/wYAAYABAQYA
+        AYABAQYAAYABAQYAAYABAQYAAYABAQYAAYABAQYAAYABAQYAAYABAQYAAYABAQYAAYABASQABP8EAAj/
+        AYABAQHAAQMBwAEDAv8BgAEBAcABAwHAAQMC/wGAAQEBwAEDAcABAwHgAQEBgAEBAcABAwHAAQMB4AEB
+        AYABAQHAAQMBwAEDAQABAQGAAQEBwAEDAcABAwHgAQEBgAEBAcABAwHAAQMBAAEBAYABAQHAAQMBwAED
+        AfABAAGAAQEBwAEDAcABAwIAAYABAQHAAQMBwAEDAgABgAEBAcABAwHAAQMB8AEAAYABAQHAAQMBwAED
+        AfABAAGAAQEBwAEHAcABBwL/AYABAQHAAQ8BwAEPBP8BwAEfAcABDwr/BAABwAEDAcABAwQAAcABAwHA
+        AQMEAAHAAQMBwAEDBAABwAEDAcABAwQAAcABAwHAAQMEAAHAAQMBwAEDBAABwAEDAcABAwQAAcABAwHA
+        AQMEAAHAAQMBwAEDAwABAQHAAQMBwAEDAwABAQHAAQMBwAEDAwABAQHAAQMBwAEDAQEB/wEBAf8BwAEH
+        AcABBwEDAf8BAwH/AcABDwHAAQ8E/wHAAR8BwAEfCw==
+</value>
+  </data>
+  <data name="treeView.Indent" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="treeView.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 141</value>
+  </data>
+  <data name="treeView.SelectedImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="treeView.Size" type="System.Drawing.Size, System.Drawing">
+    <value>440, 194</value>
+  </data>
+  <data name="treeView.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;treeView.Name" xml:space="preserve">
+    <value>treeView</value>
+  </data>
+  <data name="&gt;&gt;treeView.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TreeView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;treeView.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;treeView.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="labMainExePath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="labMainExePath.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labMainExePath.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labMainExePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 338</value>
+  </data>
+  <data name="labMainExePath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>135, 13</value>
+  </data>
+  <data name="labMainExePath.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="labMainExePath.Text" xml:space="preserve">
+    <value>Select the main executable</value>
+  </data>
+  <data name="&gt;&gt;labMainExePath.Name" xml:space="preserve">
+    <value>labMainExePath</value>
+  </data>
+  <data name="&gt;&gt;labMainExePath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labMainExePath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labMainExePath.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="btnPack.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="btnPack.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnPack.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnPack.Location" type="System.Drawing.Point, System.Drawing">
+    <value>377, 353</value>
+  </data>
+  <data name="btnPack.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 47</value>
+  </data>
+  <data name="btnPack.TabIndex" type="System.Int32, mscorlib">
+    <value>99</value>
+  </data>
+  <data name="btnPack.Text" xml:space="preserve">
+    <value>Pack!</value>
+  </data>
+  <data name="&gt;&gt;btnPack.Name" xml:space="preserve">
+    <value>btnPack</value>
+  </data>
+  <data name="&gt;&gt;btnPack.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnPack.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnPack.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <metadata name="flagsImageList.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>481, 18</value>
+  </metadata>
+  <data name="flagsImageList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAAB2
+        CQAAAk1TRnQBSQFMAgEBAgEAAWQBAgFkAQIBIAEAARABAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABgAMAARADAAEBAQABCAYAAQgYAAGAAgABgAMAAoABAAGAAwABgAEAAYABAAKAAgADwAEAAcAB3AHA
+        AQAB8AHKAaYBAAEzBQABMwEAATMBAAEzAQACMwIAAxYBAAMcAQADIgEAAykBAANVAQADTQEAA0IBAAM5
+        AQABgAF8Af8BAAJQAf8BAAGTAQAB1gEAAf8B7AHMAQABxgHWAe8BAAHWAucBAAGQAakBrQIAAf8BMwMA
+        AWYDAAGZAwABzAIAATMDAAIzAgABMwFmAgABMwGZAgABMwHMAgABMwH/AgABZgMAAWYBMwIAAmYCAAFm
+        AZkCAAFmAcwCAAFmAf8CAAGZAwABmQEzAgABmQFmAgACmQIAAZkBzAIAAZkB/wIAAcwDAAHMATMCAAHM
+        AWYCAAHMAZkCAALMAgABzAH/AgAB/wFmAgAB/wGZAgAB/wHMAQABMwH/AgAB/wEAATMBAAEzAQABZgEA
+        ATMBAAGZAQABMwEAAcwBAAEzAQAB/wEAAf8BMwIAAzMBAAIzAWYBAAIzAZkBAAIzAcwBAAIzAf8BAAEz
+        AWYCAAEzAWYBMwEAATMCZgEAATMBZgGZAQABMwFmAcwBAAEzAWYB/wEAATMBmQIAATMBmQEzAQABMwGZ
+        AWYBAAEzApkBAAEzAZkBzAEAATMBmQH/AQABMwHMAgABMwHMATMBAAEzAcwBZgEAATMBzAGZAQABMwLM
+        AQABMwHMAf8BAAEzAf8BMwEAATMB/wFmAQABMwH/AZkBAAEzAf8BzAEAATMC/wEAAWYDAAFmAQABMwEA
+        AWYBAAFmAQABZgEAAZkBAAFmAQABzAEAAWYBAAH/AQABZgEzAgABZgIzAQABZgEzAWYBAAFmATMBmQEA
+        AWYBMwHMAQABZgEzAf8BAAJmAgACZgEzAQADZgEAAmYBmQEAAmYBzAEAAWYBmQIAAWYBmQEzAQABZgGZ
+        AWYBAAFmApkBAAFmAZkBzAEAAWYBmQH/AQABZgHMAgABZgHMATMBAAFmAcwBmQEAAWYCzAEAAWYBzAH/
+        AQABZgH/AgABZgH/ATMBAAFmAf8BmQEAAWYB/wHMAQABzAEAAf8BAAH/AQABzAEAApkCAAGZATMBmQEA
+        AZkBAAGZAQABmQEAAcwBAAGZAwABmQIzAQABmQEAAWYBAAGZATMBzAEAAZkBAAH/AQABmQFmAgABmQFm
+        ATMBAAGZATMBZgEAAZkBZgGZAQABmQFmAcwBAAGZATMB/wEAApkBMwEAApkBZgEAA5kBAAKZAcwBAAKZ
+        Af8BAAGZAcwCAAGZAcwBMwEAAWYBzAFmAQABmQHMAZkBAAGZAswBAAGZAcwB/wEAAZkB/wIAAZkB/wEz
+        AQABmQHMAWYBAAGZAf8BmQEAAZkB/wHMAQABmQL/AQABzAMAAZkBAAEzAQABzAEAAWYBAAHMAQABmQEA
+        AcwBAAHMAQABmQEzAgABzAIzAQABzAEzAWYBAAHMATMBmQEAAcwBMwHMAQABzAEzAf8BAAHMAWYCAAHM
+        AWYBMwEAAZkCZgEAAcwBZgGZAQABzAFmAcwBAAGZAWYB/wEAAcwBmQIAAcwBmQEzAQABzAGZAWYBAAHM
+        ApkBAAHMAZkBzAEAAcwBmQH/AQACzAIAAswBMwEAAswBZgEAAswBmQEAA8wBAALMAf8BAAHMAf8CAAHM
+        Af8BMwEAAZkB/wFmAQABzAH/AZkBAAHMAf8BzAEAAcwC/wEAAcwBAAEzAQAB/wEAAWYBAAH/AQABmQEA
+        AcwBMwIAAf8CMwEAAf8BMwFmAQAB/wEzAZkBAAH/ATMBzAEAAf8BMwH/AQAB/wFmAgAB/wFmATMBAAHM
+        AmYBAAH/AWYBmQEAAf8BZgHMAQABzAFmAf8BAAH/AZkCAAH/AZkBMwEAAf8BmQFmAQAB/wKZAQAB/wGZ
+        AcwBAAH/AZkB/wEAAf8BzAIAAf8BzAEzAQAB/wHMAWYBAAH/AcwBmQEAAf8CzAEAAf8BzAH/AQAC/wEz
+        AQABzAH/AWYBAAL/AZkBAAL/AcwBAAJmAf8BAAFmAf8BZgEAAWYC/wEAAf8CZgEAAf8BZgH/AQAC/wFm
+        AQABIQEAAaUBAANfAQADdwEAA4YBAAOWAQADywEAA7IBAAPXAQAD3QEAA+MBAAPqAQAD8QEAA/gBAAHw
+        AfsB/wEAAaQCoAEAA4ADAAH/AgAB/wMAAv8BAAH/AwAB/wEAAf8BAAL/AgAD/wEAAb0BbwEWAe8BzwiG
+        AQkBlAJGAZQBCQiGAa4B8AH/Ab0BFiBGQAABCQH/Ab0B4wFvAfcBiwGmBWUBCQEWAkABFgEJBWUBBAGL
+        AQkB/wG9AeMBbwHvIEZAAAGGAYsBCQH/Ab0B4wFvAfcBiwGmA2UBCQEWAkABFgEJA2UBBAGLAQkB/wG9
+        AeMBbwH3AYsBhiBGQAABhgFlAQQBiwEJAf8BvQHjAW8B9wGLAaYBBAEJARYCQAEWAQkCBAGLAQkB/wG9
+        AeMBbwH3AYsBpgFlAYYgRkAAAYYBBAFlAgQBiwEJAf8BvQHjAW8B9wGLAQkBFgJAARYBCQGLAQkB/wG9
+        Am8BkgGLAgQBZQEEAYYgRkAABwkB9AL/Ar0C/wEWAkABFgT/Ar0B/wcJIIZAAAGUDRYBRgJAAUYNFgGU
+        IKZAAAFGHkABRiCmQAABRh5AAUYgpkAAAZQNFgFGAkABRg0WAZQgpkAABQkBuwEJAf8CvQT/ARYCQAEW
+        Av8CvQL/AfQBCQG7BQkgtEAAAYYCZQIEAYsBkgJvAb0B/wEJAYYBCQEWAkABFgEJAYsB9wFvAeMBtwH/
+        AQkBiwIEAmUBhiD/QAABhgFlAaYBiwH3AW8B4wG9Af8BCQGLAgQBCQEWAkABFgEJAQQBpgGLAfcBbwHj
+        Ab0B/wEJAYsBBAFlAYYg/0AAAYYBiwH3AW8B4wG9Af8BCQGLAQQDZQEJARYCQAEWAQkDZQGmAYsB9wFv
+        AeMBvQH/AQkBiwGGIP9AAAH3AW8B4wG9Af8BCQGLAQQFZQEJARYCQAEWAQkFZQGmAYsB9wFvAeMBvQH/
+        Abwg/0AAARYBvQH/AfABrgiGAQkBlAJGAZQBCQiGAc8B7wEWAW8BGiD/QAABQgFNAT4HAAE+AwABKAMA
+        AYADAAEQAwABAQEAAQEGAAEBFgAD//8AAgAL
+</value>
+  </data>
+  <metadata name="menuStrip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>600, 17</value>
+  </metadata>
+  <data name="menuStrip.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="menuStrip.Size" type="System.Drawing.Size, System.Drawing">
+    <value>464, 24</value>
+  </data>
+  <data name="menuStrip.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="menuStrip.Text" xml:space="preserve">
+    <value>menuStrip1</value>
+  </data>
+  <data name="&gt;&gt;menuStrip.Name" xml:space="preserve">
+    <value>menuStrip</value>
+  </data>
+  <data name="&gt;&gt;menuStrip.Type" xml:space="preserve">
+    <value>System.Windows.Forms.MenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;menuStrip.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;menuStrip.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="fileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 20</value>
+  </data>
+  <data name="fileToolStripMenuItem.Text" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="packToolStripMenuItem.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="packToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 22</value>
+  </data>
+  <data name="packToolStripMenuItem.Text" xml:space="preserve">
+    <value>Pack</value>
+  </data>
+  <data name="exitToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 22</value>
+  </data>
+  <data name="exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="languageToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 20</value>
+  </data>
+  <data name="languageToolStripMenuItem.Text" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="englishToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="englishToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>184, 36</value>
+  </data>
+  <data name="englishToolStripMenuItem.Text" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="russianToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="russianToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>184, 36</value>
+  </data>
+  <data name="russianToolStripMenuItem.Text" xml:space="preserve">
+    <value>Russian (Русский)</value>
+  </data>
+  <data name="helpToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 20</value>
+  </data>
+  <data name="helpToolStripMenuItem.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="aboutToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 22</value>
+  </data>
+  <data name="aboutToolStripMenuItem.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="labTreeViewCaption.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labTreeViewCaption.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labTreeViewCaption.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 125</value>
+  </data>
+  <data name="labTreeViewCaption.Size" type="System.Drawing.Size, System.Drawing">
+    <value>97, 13</value>
+  </data>
+  <data name="labTreeViewCaption.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="labTreeViewCaption.Text" xml:space="preserve">
+    <value>Files to be packed:</value>
+  </data>
+  <data name="&gt;&gt;labTreeViewCaption.Name" xml:space="preserve">
+    <value>labTreeViewCaption</value>
+  </data>
+  <data name="&gt;&gt;labTreeViewCaption.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labTreeViewCaption.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labTreeViewCaption.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="btnChangeIcon.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="btnChangeIcon.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnChangeIcon.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnChangeIcon.LinkArea" type="System.Windows.Forms.LinkArea, System.Windows.Forms">
+    <value>7, 11</value>
+  </data>
+  <data name="btnChangeIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>233, 383</value>
+  </data>
+  <data name="btnChangeIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 17</value>
+  </data>
+  <data name="btnChangeIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnChangeIcon.Text" xml:space="preserve">
+    <value>       Change icon</value>
+  </data>
+  <data name="btnChangeIcon.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;btnChangeIcon.Name" xml:space="preserve">
+    <value>btnChangeIcon</value>
+  </data>
+  <data name="&gt;&gt;btnChangeIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnChangeIcon.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnChangeIcon.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="comboMainExePath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left, Right</value>
+  </data>
+  <data name="comboMainExePath.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="comboMainExePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 354</value>
+  </data>
+  <data name="comboMainExePath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>306, 21</value>
+  </data>
+  <data name="comboMainExePath.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;comboMainExePath.Name" xml:space="preserve">
+    <value>comboMainExePath</value>
+  </data>
+  <data name="&gt;&gt;comboMainExePath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboMainExePath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;comboMainExePath.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="progressBar.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left, Right</value>
+  </data>
+  <data name="progressBar.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="progressBar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 403</value>
+  </data>
+  <data name="progressBar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>464, 8</value>
+  </data>
+  <data name="progressBar.TabIndex" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Name" xml:space="preserve">
+    <value>progressBar</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;progressBar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;progressBar.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="labOverride.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labOverride.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labOverride.Location" type="System.Drawing.Point, System.Drawing">
+    <value>211, 76</value>
+  </data>
+  <data name="labOverride.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 13</value>
+  </data>
+  <data name="labOverride.TabIndex" type="System.Int32, mscorlib">
+    <value>101</value>
+  </data>
+  <data name="labOverride.Text" xml:space="preserve">
+    <value>[Override]</value>
+  </data>
+  <data name="labOverride.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;labOverride.Name" xml:space="preserve">
+    <value>labOverride</value>
+  </data>
+  <data name="&gt;&gt;labOverride.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labOverride.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labOverride.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="labSize.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="labSize.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labSize.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="labSize.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labSize.Location" type="System.Drawing.Point, System.Drawing">
+    <value>292, 125</value>
+  </data>
+  <data name="labSize.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 13</value>
+  </data>
+  <data name="labSize.TabIndex" type="System.Int32, mscorlib">
+    <value>103</value>
+  </data>
+  <data name="labSize.Text" xml:space="preserve">
+    <value>Estimated package size: 0 Bytes</value>
+  </data>
+  <data name="&gt;&gt;labSize.Name" xml:space="preserve">
+    <value>labSize</value>
+  </data>
+  <data name="&gt;&gt;labSize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labSize.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;labSize.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <metadata name="cultureManager.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>715, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>464, 411</value>
+  </data>
+  <data name="picPassword.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="picPassword.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAc5JREFUOE9j
+        QAcvXrzgPnryZGdLe/ub9MzMHyDc3Nr29uiJEz2vXr3igSrDDkAKps+c9YSDg+MfkPsfGbMDxabNnPX0
+        9evXvEA+drBzz54FbGxs/5mZmf/n5Rd8mzx16hUQBrFZWFj+g+R27NkzH6ocE1TV1H4GUv/Lq6o+vn//
+        XgAiysDw9u1bvsqq6k9A5v+q6hqQGkxw+/9/9vCIiB9A5v9lK1dth4giwJLlK3YCqf8RkVE/QGohokgA
+        aItMY3PLLydn51/nLl9e8/rDB2NkDBIDyYHUgNRCtUHA20+frPILi77q6ev/1NbRwYtBagqLSr4C9VhC
+        tTMwTJoy5Q6QQgl1QhgYuLeBNATUNTZ+AFJYFeLCUD0QADOAkZHxv6Ki4m8QDeILCAj8BWFsclgNyC8q
+        +vb6/XvHkrKyr1xcXP8uX78x8fL16xM5OTn/lZaVfwXJ5RUUfAOpxWpAWHj4z5ev3xZHRkX9ZGVl/b9r
+        3769O3bv2Q9iR8XE/ADKlYSEhv4EqcVqAAiDUiGMDXIuzMnocjgNIBajGDBv4aLTQAqrQlx4wZKlJ4E0
+        BHz48EFx8rRpD5JT074np6T+wIuBaqZOn34fmFcUGBgYGADIwFkTE3m+MAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="picPassword.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="picPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>177, 378</value>
+  </data>
+  <data name="picPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>22, 22</value>
+  </data>
+  <data name="picPassword.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>CenterImage</value>
+  </data>
+  <data name="picPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>104</value>
+  </data>
+  <data name="picPassword.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;picPassword.Name" xml:space="preserve">
+    <value>picPassword</value>
+  </data>
+  <data name="&gt;&gt;picPassword.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picPassword.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;picPassword.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnAdvancedOptions.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="btnAdvancedOptions.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="btnAdvancedOptions.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnAdvancedOptions.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 378</value>
+  </data>
+  <data name="btnAdvancedOptions.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
+  </data>
+  <data name="btnAdvancedOptions.Size" type="System.Drawing.Size, System.Drawing">
+    <value>165, 22</value>
+  </data>
+  <data name="btnAdvancedOptions.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="btnAdvancedOptions.Text" xml:space="preserve">
+    <value>Advanced options...</value>
+  </data>
+  <data name="&gt;&gt;btnAdvancedOptions.Name" xml:space="preserve">
+    <value>btnAdvancedOptions</value>
+  </data>
+  <data name="&gt;&gt;btnAdvancedOptions.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnAdvancedOptions.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnAdvancedOptions.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="indMainExe.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="indMainExe.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="indMainExe.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 354</value>
+  </data>
+  <data name="indMainExe.Size" type="System.Drawing.Size, System.Drawing">
+    <value>4, 21</value>
+  </data>
+  <data name="indMainExe.TabIndex" type="System.Int32, mscorlib">
+    <value>102</value>
+  </data>
+  <data name="&gt;&gt;indMainExe.Name" xml:space="preserve">
+    <value>indMainExe</value>
+  </data>
+  <data name="&gt;&gt;indMainExe.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;indMainExe.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;indMainExe.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="indPackExePath.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="indPackExePath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 92</value>
+  </data>
+  <data name="indPackExePath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>4, 20</value>
+  </data>
+  <data name="indPackExePath.TabIndex" type="System.Int32, mscorlib">
+    <value>102</value>
+  </data>
+  <data name="&gt;&gt;indPackExePath.Name" xml:space="preserve">
+    <value>indPackExePath</value>
+  </data>
+  <data name="&gt;&gt;indPackExePath.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;indPackExePath.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;indPackExePath.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="indAppFolder.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="indAppFolder.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 43</value>
+  </data>
+  <data name="indAppFolder.Size" type="System.Drawing.Size, System.Drawing">
+    <value>4, 20</value>
+  </data>
+  <data name="indAppFolder.TabIndex" type="System.Int32, mscorlib">
+    <value>102</value>
+  </data>
+  <data name="&gt;&gt;indAppFolder.Name" xml:space="preserve">
+    <value>indAppFolder</value>
+  </data>
+  <data name="&gt;&gt;indAppFolder.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;indAppFolder.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;indAppFolder.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="btnIconReset.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="btnIconReset.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="btnIconReset.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnIconReset.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 7pt, style=Bold</value>
+  </data>
+  <data name="btnIconReset.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnIconReset.Location" type="System.Drawing.Point, System.Drawing">
+    <value>360, 355</value>
+  </data>
+  <data name="btnIconReset.Size" type="System.Drawing.Size, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="btnIconReset.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="btnIconReset.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;btnIconReset.Name" xml:space="preserve">
+    <value>btnIconReset</value>
+  </data>
+  <data name="&gt;&gt;btnIconReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnIconReset.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnIconReset.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="picAppIcon.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Right</value>
+  </data>
+  <data name="picAppIcon.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="picAppIcon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>328, 354</value>
+  </data>
+  <data name="picAppIcon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 45</value>
+  </data>
+  <data name="picAppIcon.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="picAppIcon.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;picAppIcon.Name" xml:space="preserve">
+    <value>picAppIcon</value>
+  </data>
+  <data name="&gt;&gt;picAppIcon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picAppIcon.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;picAppIcon.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        SUVORK5CYII=
+</value>
+  </data>
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>430, 300</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Appacker</value>
+  </data>
+  <data name="&gt;&gt;folderBrowserDialog.Name" xml:space="preserve">
+    <value>folderBrowserDialog</value>
+  </data>
+  <data name="&gt;&gt;folderBrowserDialog.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FolderBrowserDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;saveFileDialog.Name" xml:space="preserve">
+    <value>saveFileDialog</value>
+  </data>
+  <data name="&gt;&gt;saveFileDialog.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SaveFileDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;treeViewIconsList.Name" xml:space="preserve">
+    <value>treeViewIconsList</value>
+  </data>
+  <data name="&gt;&gt;treeViewIconsList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;flagsImageList.Name" xml:space="preserve">
+    <value>flagsImageList</value>
+  </data>
+  <data name="&gt;&gt;flagsImageList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;fileToolStripMenuItem.Name" xml:space="preserve">
+    <value>fileToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;fileToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;packToolStripMenuItem.Name" xml:space="preserve">
+    <value>packToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;packToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;exitToolStripMenuItem.Name" xml:space="preserve">
+    <value>exitToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;exitToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;languageToolStripMenuItem.Name" xml:space="preserve">
+    <value>languageToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;languageToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;englishToolStripMenuItem.Name" xml:space="preserve">
+    <value>englishToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;englishToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;russianToolStripMenuItem.Name" xml:space="preserve">
+    <value>russianToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;russianToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpToolStripMenuItem.Name" xml:space="preserve">
+    <value>helpToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;helpToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutToolStripMenuItem.Name" xml:space="preserve">
+    <value>aboutToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;aboutToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cultureManager.Name" xml:space="preserve">
+    <value>cultureManager</value>
+  </data>
+  <data name="&gt;&gt;cultureManager.Type" xml:space="preserve">
+    <value>Infralution.Localization.CultureManager, Infralution.Localization, Version=1.2.2.0, Culture=neutral, PublicKeyToken=af4bb5454ff71782</value>
+  </data>
+  <data name="&gt;&gt;openIconDialog.Name" xml:space="preserve">
+    <value>openIconDialog</value>
+  </data>
+  <data name="&gt;&gt;openIconDialog.Type" xml:space="preserve">
+    <value>System.Windows.Forms.OpenFileDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;timerProgressBarReset.Name" xml:space="preserve">
+    <value>timerProgressBarReset</value>
+  </data>
+  <data name="&gt;&gt;timerProgressBarReset.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>MainForm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="openIconDialog.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>853, 17</value>
+  </metadata>
+  <data name="openIconDialog.Filter" xml:space="preserve">
+    <value>All supported files|*.exe;*.dll;*.ico;*.bmp;*.jpg;*.jpeg;*.png;*.gif;*.tiff|Executables and DLLs|*.exe;*.dll|Icons|*.ico|Images|*.bmp;*.jpg;*.jpeg;*.png;*.gif;*.tiff</value>
+  </data>
+  <metadata name="timerProgressBarReset.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>50, 52</value>
+  </metadata>
+</root>
